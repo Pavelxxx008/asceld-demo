@@ -102,9 +102,9 @@ Asceld исследует другой подход: **агент выполня
 
 ## Документация
 
-- [Обзор продукта](docs/product-overview.md)
-- [Архитектура](docs/architecture.md)
-- [Процесс разработки](docs/development-process.md)
+- [Обзор продукта](product-overview.md)
+- [Архитектура](architecture.md)
+- [Процесс разработки](development-process.md)
 
 ## Демонстрационные материалы
 
